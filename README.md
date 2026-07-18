@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi there 👋, I'm Bhumika Bhoge
 
-<!--
-**bhumika20063/bhumika20063** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🎓 Third Year Computer Science Student
 
-Here are some ideas to get you started:
+## 👩‍💻 About Me
+- 🌱 Currently building a strong foundation in Python programming
+- 💻 Interested in Data Analytics and Data Science
+- 🚀Committed to continuous learning through hands-on projects
+- 📚 Actively Seeking internship opportunities to gain practical industry experience
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎯 Current Focus
+- Python Programming
+- Problem Solving
+- SQL
+- Git & GitHub
+
+## 📫 Connect with Me
+- LinkedIn: https://www.linkedin.com/in/bhumika-bhoge-81b697357
+- Email: bhumikabhoge3@gmail.com
